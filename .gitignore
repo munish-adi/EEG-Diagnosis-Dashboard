@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.idea/
+venv/
+.venv/
+
+saved_models/
+data/
+*.joblib
+*.pkl
